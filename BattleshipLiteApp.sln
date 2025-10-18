@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleshipLite", "BattleshipLite\BattleshipLite.csproj", "{7BD4287F-B203-4D8D-BB93-4C72B3B3D2E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleShipLiteLibrary", "BattleShipLiteLibrary\BattleShipLiteLibrary.csproj", "{6999054B-3429-4D69-A925-40E6108A493E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BD4287F-B203-4D8D-BB93-4C72B3B3D2E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BD4287F-B203-4D8D-BB93-4C72B3B3D2E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BD4287F-B203-4D8D-BB93-4C72B3B3D2E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BD4287F-B203-4D8D-BB93-4C72B3B3D2E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6999054B-3429-4D69-A925-40E6108A493E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6999054B-3429-4D69-A925-40E6108A493E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6999054B-3429-4D69-A925-40E6108A493E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6999054B-3429-4D69-A925-40E6108A493E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB33E560-6B63-4AFD-93BA-E5251041C6A4}
+	EndGlobalSection
+EndGlobal
